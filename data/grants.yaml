@@ -148,18 +148,16 @@
   category: adjacent
   microbiome_focus: none
   canadian_eligibility: lead
-  anticipated: true
   deadlines:
-    - {type: letter of intent, date: 2026-12-10, approx: true}
-    - {type: full application (invited), date: 2027-02-11, approx: true}
-  amount: {currency: CAD, max_per_year: 70000, max_total: 140000, note: "Up to $140K over 2 years; indirect costs not eligible"}
+    - {type: letter of intent, date: 2026-12-07}
+    - {type: full application (invited), date: 2027-02-11}
+  amount: {currency: CAD, max_total: 145000, note: "Up to $145K over 2 years (increased from $140K); indirect costs not eligible. One LOI per applicant"}
   duration_years: {max: 2}
   url: https://cancerresearchsociety.ca/funding-programs/operating-grants/
-  summary: Fundamental and early translational cancer research (relevant for tumour/cancer microbiome work). Dates estimated from the 2026 cycle (LOI Dec 10, full application Feb 11).
+  summary: Fundamental and early translational cancer research (relevant for tumour/cancer microbiome work). Call launched Nov 12, 2026; LOI due Dec 7, 2026 (11:59 pm ET); funding decisions September 2027.
   eligibility: PI and co-applicants must hold a research position at a Canadian institution. Clinical trials not eligible.
   tags: [cancer, foundation]
-  needs_verification: [deadlines]
-  last_verified: 2026-11-25
+  last_verified: 2026-11-30
   added: 2026-11-25
 
 - id: cihr-project-spring-2027
@@ -376,3 +374,43 @@
   needs_verification: [amount]
   last_verified: 2026-11-25
   added: 2026-11-25
+
+- id: biocodex-canada-2027
+  title: Biocodex Microbiota Foundation – Call for Projects Canada (2027)
+  funder: Biocodex Microbiota Foundation
+  funder_country: OTHER
+  category: microbiome
+  microbiome_focus: human
+  canadian_eligibility: lead
+  anticipated: true
+  deadlines:
+    - {type: application, date: 2027-10-29, approx: true}
+  amount: {currency: EUR, max_total: 35000, note: "2026 call: €35,000 total (≈$50K CAD) for one project of 1–2 years"}
+  duration_years: {min: 1, max: 2}
+  url: https://biocodexmicrobiotafoundation.com/national-research-grant/call-projects-canada
+  summary: Annual national grant for Canadian researchers on the microbiome in human health and disease (translational animal models encouraged). Date estimated from the 2026 call (deadline Oct 30, 2026; 2025 call closed Oct 31, 2025).
+  eligibility: Academic researchers based in Canada (per 2026 call); one grant awarded per year.
+  tags: [foundation, gut-microbiota, small-grant]
+  needs_verification: [deadlines, amount]
+  last_verified: 2026-11-30
+  added: 2026-11-30
+
+- id: biocodex-international-2028
+  title: Biocodex Microbiota Foundation – International Call for Projects (2028)
+  funder: Biocodex Microbiota Foundation
+  funder_country: INTL
+  category: microbiome
+  microbiome_focus: human
+  canadian_eligibility: lead
+  anticipated: true
+  deadlines:
+    - {type: application, date: 2027-11-30, approx: true}
+  amount: {currency: EUR, max_total: 200000, note: "2027 call: €200,000 for one project of 1–3 years; overheads capped at 10% (figures from a repost of the call, not the official page)"}
+  duration_years: {min: 1, max: 3}
+  url: https://www.biocodexmicrobiotafoundation.com/international-research-grant/international-call-projects
+  summary: One large international grant per year on a rotating gut-microbiota theme (2027 call — diet–microbiome interactions and immune function in human disease — closed Nov 30, 2026). Date estimated from that cycle.
+  eligibility: Physicians, PhDs and PharmDs from any country (previous international winners excluded); 2027 call required human studies in a disease context.
+  tags: [foundation, international, gut-microbiota]
+  needs_verification: [deadlines, amount, eligibility]
+  last_verified: 2026-11-30
+  added: 2026-11-30
