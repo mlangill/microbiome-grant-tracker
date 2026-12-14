@@ -24,7 +24,7 @@
   summary: Translational projects developing microbiome-based interventions for chronic diseases affecting Canadians. LOI stage closed; full proposals by invitation.
   eligibility: Principal applicants at or above Assistant Professor, working in Canada at least 50% of the time.
   tags: [translational, therapeutics, foundation]
-  last_verified: 2026-11-25
+  last_verified: 2026-12-14
   added: 2026-11-25
 
 - id: weston-mint-call-2
@@ -39,11 +39,11 @@
   amount: {currency: CAD, max_total: 500000, note: "Stage I up to $500K over max 30 months (up to 18 projects per call)"}
   duration_years: {max: 2.5}
   url: https://westonfoundation.ca/weston-family-microbiome-initiative/
-  summary: Second MINT call, announced by the Foundation for 2027. Dates not yet released — watch for the LOI deadline.
+  summary: Second MINT call. Per the MINT FAQ, Grant Call 2 launches in September 2027 (awards April 2028, funding from May 2028); LOI and proposal deadlines not yet released.
   eligibility: Expected to match Call I (Assistant Professor or above, working in Canada at least 50% of the time).
   tags: [translational, therapeutics, foundation]
   needs_verification: [deadlines]
-  last_verified: 2026-11-25
+  last_verified: 2026-12-14
   added: 2026-11-25
 
 - id: eup-ohamr-jtc-2027
@@ -91,13 +91,13 @@
   canadian_eligibility: lead
   deadlines:
     - {type: application, date: 2027-09-23}
-  amount: {currency: EUR, note: "Innovation Action; budget not yet confirmed"}
+  amount: {currency: EUR, note: "Innovation Action; total topic budget €15.5M; per-project EU contribution not yet stated"}
   url: https://www.horizon-europe.gouv.fr/towards-commercialization-food-systems-microbiome-solutions-41793
   summary: "Topic HORIZON-CL6-2027-02-FARM2FORK-07 (Innovation Action): scaling and in-situ testing of microbiome-based products for food systems."
   eligibility: Canada is associated to Horizon Europe Pillar II (consortium participation, direct funding).
   tags: [food-systems, innovation, international, consortium]
-  needs_verification: [deadlines, amount]
-  last_verified: 2026-11-25
+  needs_verification: [amount]
+  last_verified: 2026-12-14
   added: 2026-11-25
 
 - id: ccc-gia-2027
@@ -108,16 +108,15 @@
   microbiome_focus: human
   canadian_eligibility: lead
   deadlines:
-    - {type: letter of intent, date: 2027-01-05}
-    - {type: full application (invited), date: 2027-02-15, approx: true}
+    - {type: letter of intent, date: 2027-01-08}
+    - {type: full application (invited), date: 2027-02-12}
   amount: {currency: CAD, max_per_year: 125000, note: "Up to $125K/year for up to 3 years, contingent on available funds; 3 grants to be funded in 2027 (4 in 2026)"}
   duration_years: {max: 3}
   url: https://crohnsandcolitis.ca/research/apply-for-funding
-  summary: IBD-related research projects. Competition opened Dec 3, 2026; LOIs accepted until Jan 5, 2027 (not reviewed Dec 24 – Jan 3). Invited full applications due mid-February 2027 (exact date TBC); review June, decisions by end of July 2027.
+  summary: IBD-related research projects. Competition opened Dec 3, 2026; LOIs accepted until Jan 8, 2027 via ProposalCentral (not reviewed Dec 24 – Jan 3). Invited full applications due Feb 12, 2027; review June, decisions by end of July 2027.
   eligibility: PI must reside in Canada and be a member of the Crohn's and Colitis Canada IBD Research Institute.
   tags: [IBD, foundation]
-  needs_verification: [deadlines]
-  last_verified: 2026-12-07
+  last_verified: 2026-12-14
   added: 2026-11-25
 
 - id: rainin-innovator-2028
@@ -242,22 +241,23 @@
   added: 2026-11-25
 
 - id: nfrf-transformation-next
-  title: NFRF Transformation – next competition
+  title: NFRF Transformation – 2028 competition
   funder: New Frontiers in Research Fund (NFRF)
   funder_country: CA
   category: open-program
   microbiome_focus: none
   canadian_eligibility: lead
-  anticipated: true
-  deadlines: []
-  amount: {currency: CAD, max_per_year: 4000000, max_total: 24000000, note: "Up to $4M/year (incl. indirect costs) for up to 6 years"}
+  deadlines:
+    - {type: notice of intent, date: 2027-02-02}
+    - {type: letter of intent, date: 2027-04-06}
+    - {type: full application (invited), date: 2027-11-30}
+  amount: {currency: CAD, max_per_year: 4000000, max_total: 24000000, note: "$2M–$4M/year including indirect costs (≤25% of direct costs) for 6 years; $144M competition budget; ~2% national success rate"}
   duration_years: {max: 6}
-  url: https://sshrc-crsh.canada.ca/funding-financement/nfrf-fnfr/transformation/transformation-eng.aspx
-  summary: Large-scale, Canadian-led interdisciplinary projects. Expected to launch in spring 2027 with NOI → LOI → full application stages.
-  eligibility: Interdisciplinary teams of five or more members.
+  url: https://sshrc-crsh.canada.ca/funding-financement/nfrf-fnfr/transformation/2028/competition-concours-eng.aspx
+  summary: Large-scale, Canadian-led interdisciplinary projects. 2028 competition opened Dec 8, 2026; NOI is mandatory. Results May 2028, grants start Jul 1, 2028. Institutions set earlier internal deadlines.
+  eligibility: NPI must be an independent researcher at an eligible Canadian institution; at least five confirmed members at NOI, including early-career researchers; must integrate disciplines from at least two federal agencies' mandates.
   tags: [NFRF, team, large-scale]
-  needs_verification: [deadlines]
-  last_verified: 2026-11-25
+  last_verified: 2026-12-14
   added: 2026-11-25
 
 - id: cfi-innovation-fund-2027
@@ -363,15 +363,15 @@
   microbiome_focus: none
   canadian_eligibility: lead
   deadlines:
-    - {type: stage 1 application, date: 2026-09-04}
+    - {type: expression of interest, date: 2026-12-02}
     - {type: full proposal (invited), date: 2027-02-04}
-  amount: {currency: CAD, note: "Amount not stated on the call page"}
+  amount: {currency: CAD, max_total: 500000, note: "Up to $500K per project over 6–36 months; $2M available in the round"}
+  duration_years: {min: 0.5, max: 3}
   url: https://researchns.ca/ear-to-the-ground-research-investments-e2g/
-  summary: Nova Scotia research with a clear line of sight to economic impact (life sciences and health sciences included). Invitations to full proposal Dec 11, 2026; pitches mid-late Feb 2027.
+  summary: Nova Scotia research with a clear line of sight to economic impact (life sciences and health sciences included). Round 3 EOIs closed Dec 2, 2026; invitations to full proposal Dec 11, 2026; pitches mid-late Feb 2027; decisions expected March 2027.
   eligibility: Project lead and host organisation must be based in Nova Scotia; named end users required.
   tags: [Nova Scotia, provincial, economic-impact]
-  needs_verification: [amount]
-  last_verified: 2026-11-25
+  last_verified: 2026-12-14
   added: 2026-11-25
 
 - id: biocodex-canada-2027
