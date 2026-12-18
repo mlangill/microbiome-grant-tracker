@@ -43,7 +43,7 @@
   }
 
   // ---------- filters ----------
-  const controls = ["f-search", "f-region", "f-window", "f-sort", "f-cat-microbiome", "f-cat-adjacent", "f-cat-open", "f-human", "f-min", "f-unknown", "f-archive"];
+  const controls = ["f-search", "f-region", "f-window", "f-sort", "f-cat-microbiome", "f-cat-adjacent", "f-cat-open", "f-human", "f-min", "f-unknown", "f-archive", "f-invited"];
 
   function readFilters() {
     return {
@@ -57,6 +57,7 @@
       basis: document.querySelector("input[name=f-basis]:checked").value,
       unknown: $("f-unknown").checked,
       archive: $("f-archive").checked,
+      hideInvited: $("f-invited").checked,
       view: document.querySelector("input[name=f-view]:checked").value,
     };
   }
@@ -81,6 +82,7 @@
     $("f-human").checked = !!f.human;
     $("f-unknown").checked = f.unknown !== false;
     $("f-archive").checked = !!f.archive;
+    $("f-invited").checked = f.hideInvited !== false;
     for (const [name, val] of [["f-basis", f.basis], ["f-view", f.view]]) {
       const el = val && document.querySelector(`input[name=${name}][value=${val}]`);
       if (el) el.checked = true;
@@ -89,6 +91,7 @@
 
   function passes(g, st, f) {
     if (st.key === "closed" && !f.archive) return false;
+    if (st.key === "invited" && f.hideInvited) return false;
     if (!f.cats[g.category]) return false;
     if (f.human && g.microbiome_focus !== "human") return false;
     if (f.region === "ca" && g.funder_country !== "CA") return false;
@@ -200,8 +203,10 @@
     const all = DATA.grants.map((g) => ({ g, st: status(g) }));
     const rows = sortRows(all.filter((r) => passes(r.g, r.st, f)), f.sort);
     const closedHidden = all.filter((r) => r.st.key === "closed").length;
+    const invitedHidden = all.filter((r) => r.st.key === "invited").length;
     $("count").textContent = `${rows.length} of ${all.length} calls shown` +
-      (!f.archive && closedHidden ? ` · ${closedHidden} closed call${closedHidden > 1 ? "s" : ""} hidden` : "");
+      (!f.archive && closedHidden ? ` · ${closedHidden} closed call${closedHidden > 1 ? "s" : ""} hidden` : "") +
+      (f.hideInvited && invitedHidden ? ` · ${invitedHidden} invite-only call${invitedHidden > 1 ? "s" : ""} hidden` : "");
 
     const out = $("results");
     if (!rows.length) {
